@@ -1,0 +1,110 @@
+/* Main page styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #3b2923;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #6b3828;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    max-width: 150px;
+}
+
+/* Navigation */
+nav {
+    background-color: #e8c6a5;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: #3b2923;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 25px;
+}
+
+h1, h2 {
+    color: #6b3828;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Images and figures */
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+figcaption {
+    font-style: italic;
+    color: #705c50;
+}
+
+/* Forms */
+form {
+    max-width: 600px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #6b3828;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #6b3828;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
