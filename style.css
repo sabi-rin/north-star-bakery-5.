@@ -108,3 +108,8 @@ footer {
         padding: 15px;
     }
 }
+.error-message {
+    color: #b00020;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}

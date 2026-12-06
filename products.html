@@ -24,6 +24,7 @@
            <h2>Breads</h2>
            <img src="images/bakery-bread_c.png" alt="Several fresh loaves of bread displayed in the bakery">
            <p>Our bread selection includes different kinds of fresh loaves. Prices are about $4 to $9 depending on the type and size.</p>
+           <button class="favorite-button" data-favorite="Breads">Save to Favorites</button>
            <figure>
                <img src="images/bakery-signature-loaf_c.png" alt="Round Signature Loaf with a flour-dusted crust">
                <figcaption>Our Signature Loaf is a simple bakery favorite with a crisp crust.</figcaption>
@@ -32,15 +33,24 @@
        <section>
            <h2>Pastries</h2>
            <p>Pastries are a good choice for breakfast, a snack, or sharing. Prices are about $2 to $6 each.</p>
+           <button class="favorite-button" data-favorite="Pastries">Save to Favorites</button>
        </section>
        <section>
            <h2>Cakes</h2>
            <p>Cakes can be requested for birthdays and other special occasions. Prices are about $20 to $60 depending on size and design.</p>
+           <button class="favorite-button" data-favorite="Cakes">Save to Favorites</button>
        </section>
        <p>Prices are estimates and may change. Contact us to ask what is available or to request a pre order. There is no online checkout.</p>
+
+<section>
+    <h2>My Favorite Categories</h2>
+    <p id="favorites-list">You have not saved any favorites yet.</p>
+</section>
    </main>
    <footer>
        <p>North Star Bakery | Fresh baking for our community</p>
    </footer>
+
+   <script src="script.js" defer></script>
 </body>
 </html>
